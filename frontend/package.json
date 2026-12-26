@@ -38,7 +38,6 @@
     "@zfegg/admin-layout": "^0.4.0"
   },
   "devDependencies": {
-    "@svgr/rollup": "^8.1.0",
     "@types/js-cookie": "^3.0.6",
     "@types/lodash": "^4.17.28",
     "@types/node": "^26.6.12",
