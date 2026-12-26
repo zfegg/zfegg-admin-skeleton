@@ -3,10 +3,12 @@
 namespace BookTest\Entity;
 
 use Doctrine\ORM\EntityManagerInterface;
+use PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations;
 use Zfegg\Admin\Admin\Test\InitEntityTrait;
 use Zfegg\ApiRestfulHandler\Test\RestfulApiTestTrait;
 use Zfegg\ExpressiveTest\AbstractActionTestCase;
 
+#[AllowMockObjectsWithoutExpectations]
 class GroupTest extends AbstractActionTestCase
 {
     use InitEntityTrait;

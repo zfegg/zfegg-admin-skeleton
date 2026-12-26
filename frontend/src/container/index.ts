@@ -12,7 +12,7 @@ container.configure({
         [new ReflectionBasedAbstractFactory(), Lifecycle.SINGLETON],
     ],
 });
-container.configure(config.dependencies);
+container.configure(config.dependencies ?? {});
 container.registerInstance('config', config);
 
 baseServiceProvider(container);

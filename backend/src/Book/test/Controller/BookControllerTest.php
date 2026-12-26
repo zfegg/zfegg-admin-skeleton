@@ -4,9 +4,11 @@ namespace BookTest\Controller;
 
 use Book\Entity\Book;
 use Doctrine\ORM\EntityManagerInterface;
+use PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations;
 use Zfegg\Admin\Admin\Test\InitEntityTrait;
 use Zfegg\ExpressiveTest\AbstractActionTestCase;
 
+#[AllowMockObjectsWithoutExpectations]
 class BookControllerTest extends AbstractActionTestCase
 {
     use InitEntityTrait;

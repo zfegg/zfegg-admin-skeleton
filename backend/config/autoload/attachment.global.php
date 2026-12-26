@@ -21,6 +21,6 @@ return [
         'url' => 'http://localhost:4000/uploads'
     ],
     Filesystem::class => [
-        'url' => 'public/uploads'
+        'path' => 'public/uploads'
     ],
 ];

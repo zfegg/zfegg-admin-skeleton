@@ -42,7 +42,7 @@ class BookRepository extends EntityRepository
             $dql .= ($name ? 'WHERE o.name=:name' : '');
             $params = ['name' => $name];
         }
-        $query = $this->_em->createQuery($dql);
+        $query = $this->getEntityManager()->createQuery($dql);
         $query->setParameters($params);
         $query->setFirstResult(($page - 1) * $pageSize);
         $query->setMaxResults($pageSize);
@@ -63,10 +63,11 @@ class BookRepository extends EntityRepository
         }
         $sql .= " LIMIT $page, $pageSize";
 
-        $rsm = new ResultSetMappingBuilder($this->_em);
-        $rsm->addRootEntityFromClassMetadata($this->_entityName, 'books');
+        $em = $this->getEntityManager();
+        $rsm = new ResultSetMappingBuilder($em);
+        $rsm->addRootEntityFromClassMetadata($this->getClassName(), 'books');
 
-        $query = $this->_em->createNativeQuery($sql, $rsm);
+        $query = $em->createNativeQuery($sql, $rsm);
         $query->setParameters($params);
 
         return $query->getResult();

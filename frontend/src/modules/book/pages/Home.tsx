@@ -1,13 +1,11 @@
-import { PageContainer } from "@ant-design/pro-layout";
-import ProCard from "@ant-design/pro-card";
-import React from "react";
+import { PageContainer, ProCard } from '@ant-design/pro-components'
 
 const Home = () => (
-    <PageContainer>
-        <ProCard>
-            Welcome
-        </ProCard>
-    </PageContainer>
-);
+  <PageContainer>
+    <ProCard>
+      Welcome
+    </ProCard>
+  </PageContainer>
+)
 
 export default Home
