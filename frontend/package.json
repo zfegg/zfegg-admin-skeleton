@@ -14,9 +14,9 @@
   "dependencies": {
     "@ant-design/icons": "^6.3.4",
     "@ant-design/pro-components": "3.1.16-2",
-    "@zfegg/admin-admin": "^0.5.0",
+    "@zfegg/admin-admin": "^0.6.0",
     "@zfegg/admin-data-source-components": "^0.5.0",
-    "@zfegg/admin-layout": "^0.4.0",
+    "@zfegg/admin-layout": "^0.5.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "antd": "^6.7.5",
@@ -35,7 +35,7 @@
   },
   "overrides": {
     "@zfegg/admin-data-source-components": "^0.5.0",
-    "@zfegg/admin-layout": "^0.4.0"
+    "@zfegg/admin-layout": "^0.5.0"
   },
   "devDependencies": {
     "@types/js-cookie": "^3.0.6",
